@@ -22,7 +22,7 @@ getset = "0.1.6"
 # Configuration
 serde = { version = "1.0.228", features = ["derive"] }
 toml = "1.0.6"
-walkdir = "2.5.0"
+walkdir = "3.1.0"
 
 [build-dependencies]
 toml = "1.0.6"
